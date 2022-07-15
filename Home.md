@@ -8,8 +8,9 @@ Motivation for educators and students might be:
 
 Although the program has been created to target educators and students, in particular to provide a list of projects that can be used as capstone projects for senior design classes or as master or PhD theses, anyone, including industry professionals, can work on these projects if they wish.
 ## How to participate
-Select a project you want to work on and fill out this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u) using the project number that is at the top and at the bottom of the project description page (if you want to select more projects at the same time, please fill out one form for each project). You will then receive a confirmation email with more information and a summary of the data you entered in the form.
+Select a project you want to work on and fill out this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u) using the project number that is at the top and at the bottom of the project description page (if you want to select more projects at the same time, please fill out one form for each project). You will then receive a confirmation email with more information and a summary of the data you entered in the form. 
 You will be given a deadline (four months from the signup date) but this is not a strict deadline, just let us know if you need more time. We use the deadline to check if there is still interest in pursuing the project after the four month time has passed, in case we have not heard from you earlier.
+If you work in a team, please have only one person, the point of contact, signing up for the project. The name of the other team members will be provided by the point of contact when filling out the submission form so that everyone will receive the rewards.
 
 ## Instructions for project solution submission
 If you have already registered your intent to complete one of the projects (via this [link](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u)), follow the steps below for completing your project and become eligible for the rewards:
@@ -21,7 +22,7 @@ If you have already registered your intent to complete one of the projects (via 
 If you submit your solution following these steps, we will review it and if the project requirements are satisfied you will receive the rewards as outlined below and when you [registered](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u).
 ## Rewards
 Below is the list of rewards we currently provide for accepted solutions:
--	Certificate of completion 
+-	Official MathWorks certificate of completion 
 -	Endorsement for positions at MathWorks (internship, full time, student ambassador)
 -	LinkedIn recommendation 
 -	MathWorks T-shirts 
@@ -37,3 +38,58 @@ Use the same two forms from the section above to contact us by specifying the ty
 ## Feedback
 If you have ideas or feedback to improve the MathWorks Excellence in Innovation program, please provide comments [here](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions/2).
 We very much value your feedback and any suggestion is much appreciated!
+
+## Current project submissions
+
+Here you can find the list of the projects that have received at least one submission and corresponsing link.
+
+<table>
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Portable%20Charging%20System%20for%20Electric%20Vehicles">Portable Charging System for Electric Vehicles </a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Portable%20Charging%20System%20for%20Electric%20Vehicles/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Path%20Planning%20for%20Autonomous%20Race%20Cars">Path Planning for Autonomous Race Cars </a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Path%20Planning%20for%20Autonomous%20Race%20Cars/students%20submissions">Current submissions<a/>
+</td>
+</tbody>
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Path%20Planning%20for%20Autonomous%20Race%20Cars">Behavioral Modelling of Phase-Locked Loop using Deep Learning Techniques</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Behavioral%20Modelling%20of%20Phase-Locked%20Loop%20using%20Deep%20Learning%20Techniques/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Speech%20Background%20Noise%20Suppression%20with%20Deep%20Learning">Speech Background Noise Suppression with Deep Learning</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Speech%20Background%20Noise%20Suppression%20with%20Deep%20Learning/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Deep%20Learning%20for%20UAV%20Infrastructure%20Inspection">Deep Learning for UAV Infrastructure Inspection</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Deep%20Learning%20for%20UAV%20Infrastructure%20Inspection/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Signal%20Coverage%20Maps%20Using%20Measurements%20and%20Machine%20Learning">Signal Coverage Maps Using Measurements and Machine Learning</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Signal%20Coverage%20Maps%20Using%20Measurements%20and%20Machine%20Learning/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/MIMO%20Engine%20Airpath%20Control">MIMO Engine Airpath Control</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/MIMO%20Engine%20Airpath%20Control/students%20submissions">Current submissions<a/>
+</td>
+</tbody>
+</table>
+
+## Video Tutorials
+
+We have recently created a playlist, in our YouTube channel, of video tutorials for some of the submitted solutions to help get a better understanding on how the solutions work and how to run them. A huge thanks to all the students who volunteered for making such useful videos. More videos to come soon!
+
+[YouTube playlist](https://www.youtube.com/playlist?list=PLn8PRpmsu08ogRonqegcx8xJCSSQO5yVX)
