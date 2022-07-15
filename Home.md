@@ -6,7 +6,7 @@ Motivation for educators and students might be:
 -	Gaining skills and experience on industry relevant problems
 -	MathWorks endorsements and gadgets 
 
-Although the program has been created to target educators and students, in particular to provide a list of projects that can be used as capstone projects for senior design classes or as master or PhD theses, anyone, including industry professionals, can work on these projects.
+Although the program has been created to target educators and students, in particular to provide a list of projects that can be used as capstone projects for senior design classes or as master or PhD theses, anyone, including industry professionals, can work on these projects if they wish.
 ## How to participate
 Select a project you want to work on and fill out this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u) using the project number that is at the top and at the bottom of the project description page (if you want to select more projects at the same time, please fill out one form for each project). You will then receive a confirmation email with more information and a summary of the data you entered in the form.
 You will be given an deadline (four months from the signup date) but this is not a strict deadline, just let us know if you need more time. We use the deadline to check if there is still interest in pursuing the project after the four month time has passed, in case we have not heard from you earlier.
