@@ -25,7 +25,7 @@ Below is the list of rewards we currently provide for accepted solutions:
 -	Endorsement for positions at MathWorks (internship, full time, student ambassador)
 -	LinkedIn recommendation 
 -	MathWorks T-shirts 
-# Discussion Board
-# Propose your own project ideas
-# Feedback
-# Contact us
+## Discussion Board
+## Propose your own project ideas
+## Feedback
+## Contact us
