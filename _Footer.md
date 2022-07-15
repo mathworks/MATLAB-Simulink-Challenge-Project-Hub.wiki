@@ -1,4 +1,9 @@
 
 ***
+<img align="left" src="https://gist.githubusercontent.com/robertogl/e0115dc303472a9cfd52bbbc8edb7665/raw/logo.png" width="80">
 
-**_MathWorks Excellence in Innovation_** <img align="left" src="https://gist.githubusercontent.com/robertogl/e0115dc303472a9cfd52bbbc8edb7665/raw/logo.png" width="80">
+**MathWorks**
+
+**_Excellence in Innovation_**
+
+
