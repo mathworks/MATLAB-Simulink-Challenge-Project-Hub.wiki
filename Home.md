@@ -29,15 +29,6 @@ Below is the list of rewards we currently provide for accepted solutions:
 ## Discussion Board
 To provide help as you work on the project, we have created the [discussion forum](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions) to allow you to ask any questions and/or share any ideas or doubts. MathWorks engineers will do their best to respond promptly. You can also use the discussion board to seek for collaborators. Each project has a dedicated discussion forum that can be accessed from the project description page directly.
 Please do not hesitate to use the forum to ask any questions!
-## Propose your own project ideas
-If you have ideas for new projects with industry relevance and interested in posting them on this repository, please let us know using the forms below. 
- - If you are faculty, let us know about your interest in nominating a new project <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UNU8xUzJQUU0xQ0FBQkNFSjkwTE5aQ0o1Ry4u)</strong>.
-- If you are in industry and interested in nominating a new project contact us <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UOFNSTTZIWk83M0g5RTlHMEhMNFUyR1EwQS4u)</strong>.
-## Contact us
-Use the same two forms from the section above to contact us by specifying the type of inquiry. 
-## Feedback
-If you have ideas or feedback to improve the MathWorks Excellence in Innovation program, please provide comments [here](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions/2).
-We very much value your feedback and any suggestion is much appreciated!
 
 ## Current project submissions
 
@@ -86,10 +77,66 @@ Here you can find the list of the projects that have received at least one submi
 <td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/MIMO%20Engine%20Airpath%20Control/students%20submissions">Current submissions<a/>
 </td>
 </tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Face%20Detection%20and%20Human%20Tracking%20Robot">Face Detection and Human Tracking Robot</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Face%20Detection%20and%20Human%20Tracking%20Robot/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Voice%20Controlled%20Robot">Voiced Controlled Robot</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Voice%20Controlled%20Robot/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Traffic%20Data%20Analysis%20for%20Modelling%20and%20Prediction%20of%20Traffic%20Scenarios">Traffic Data Analysis for Modeling and Prediction of Traffic Scenarios</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Traffic%20Data%20Analysis%20for%20Modelling%20and%20Prediction%20of%20Traffic%20Scenarios/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Aggressive%20Maneuver%20Stabilization%20for%20a%20Minidrone">Aggressive Maneuver Stabilization for a Minidrone</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Aggressive%20Maneuver%20Stabilization%20for%20a%20Minidrone/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Machine%20Learning%20for%20Motor%20Control">Machine Learning for Motor Control</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Machine%20Learning%20for%20Motor%20Control/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Autonomous%20Navigation%20for%20Vehicles%20in%20Rough%20Terrain">Autonomous Navigation for Vehicles in Rough Terrain</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Autonomous%20Navigation%20for%20Vehicles%20in%20Rough%20Terrain/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+
 </table>
 
 ## Video Tutorials
 
-We have recently created a playlist, in our YouTube channel, of video tutorials for some of the submitted solutions to help get a better understanding on how the solutions work and how to run them. A huge thanks to all the students who volunteered for making such useful videos. More videos to come soon!
+We have recently created a playlist, in our YouTube channel, of video tutorials for some of the submitted solutions to help get a better understanding on how the solutions work and how to run them. A huge thanks to all the students who volunteered for making such useful videos. 
+If you have submitted your solution or still working on it and are interested in submitting a video tutorial of your project, please let us know. We will give you more gadgets as a sign of gratitude. Moreover, the videos will be advertised on several channels including social networks, thus, your work will  get visibility important to lunch for future career! 
 
-[YouTube playlist](https://www.youtube.com/playlist?list=PLn8PRpmsu08ogRonqegcx8xJCSSQO5yVX)
+[**YouTube playlist**](https://www.youtube.com/playlist?list=PLn8PRpmsu08ogRonqegcx8xJCSSQO5yVX)
+
+More videos to come soon!
+
+## Propose your own project ideas
+If you have ideas for new projects with industry relevance and interested in posting them on this repository, please let us know using the forms below. 
+ - If you are faculty, let us know about your interest in nominating a new project <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UNU8xUzJQUU0xQ0FBQkNFSjkwTE5aQ0o1Ry4u)</strong>.
+- If you are in industry and interested in nominating a new project contact us <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UOFNSTTZIWk83M0g5RTlHMEhMNFUyR1EwQS4u)</strong>.
+## Contact us
+Use the same two forms from the section above to contact us by specifying the type of inquiry. 
+## Feedback
+If you have ideas or feedback to improve the MathWorks Excellence in Innovation program, please provide comments [here](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions/2).
+We very much value your feedback and any suggestion is much appreciated!
