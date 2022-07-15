@@ -29,5 +29,9 @@ Below is the list of rewards we currently provide for accepted solutions:
 To provide help as you work on the project, we have created the [discussion forum](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions) to allow you to ask any questions and/or share any ideas or doubts. MathWorks engineers will do their best to respond promptly. You can also use the discussion board to seek for collaborators. Each project has a dedicated discussion forum that can be accessed from the project description page directly.
 Please do not hesitate to use the forum to ask any questions!
 ## Propose your own project ideas
+If you have ideas for new projects with industry relevance and interested in posting them on this repository, please let us know using the forms below. 
+ - If you are faculty, let us know about your interest in nominating a new project <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UNU8xUzJQUU0xQ0FBQkNFSjkwTE5aQ0o1Ry4u)</strong>.
+- If you are in industry and interested in nominating a new project contact us <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UOFNSTTZIWk83M0g5RTlHMEhMNFUyR1EwQS4u)</strong>.
+
 ## Feedback
 ## Contact us
