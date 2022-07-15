@@ -8,8 +8,8 @@ Motivation for educators and students might be:
 
 Although the program has been created to target educators and students, in particular to provide a list of projects that can be used as capstone projects for senior design classes or as master or PhD theses, anyone, including industry professionals, can work on these projects.
 ## How to participate
-Once you have selected a project you want to work on, fill out this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u) using the project number that is at the top and at the bottom of the project description page. You will then receive a confirmation email with more information and a summary of the data you entered in the form.
-You will be given an informal deadline (after 4 months from the signup date) but this is not a strict deadline, just let us know if you need more time. We use the deadline as a mean to filter spurious signups or to check if there is still interest in pursuing the project.
+Select a project you want to work on and fill out this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u) using the project number that is at the top and at the bottom of the project description page (if you want to select more projects at the same time, please fill out one form for each project). You will then receive a confirmation email with more information and a summary of the data you entered in the form.
+You will be given an deadline (four months from the signup date) but this is not a strict deadline, just let us know if you need more time. We use the deadline to check if there is still interest in pursuing the project after the four month time has passed, in case we have not heard from you earlier.
 
 ## Instructions for project solution submission
 If you have already registered your intent to complete one of the projects (via this [link](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u)), follow the steps below for completing your project and become eligible for the rewards:
@@ -26,6 +26,8 @@ Below is the list of rewards we currently provide for accepted solutions:
 -	LinkedIn recommendation 
 -	MathWorks T-shirts 
 ## Discussion Board
+To provide help as you work on the project, we have created the [discussion forum](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions) to allow you to ask any questions and/or share any ideas or doubts. MathWorks engineers will do their best to respond promptly. You can also use the discussion board to seek for collaborators. Each project has a dedicated discussion forum that can be accessed from the project description page directly.
+Please do not hesitate to use the forum to ask any questions!
 ## Propose your own project ideas
 ## Feedback
 ## Contact us
