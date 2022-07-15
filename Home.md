@@ -32,6 +32,8 @@ Please do not hesitate to use the forum to ask any questions!
 If you have ideas for new projects with industry relevance and interested in posting them on this repository, please let us know using the forms below. 
  - If you are faculty, let us know about your interest in nominating a new project <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UNU8xUzJQUU0xQ0FBQkNFSjkwTE5aQ0o1Ry4u)</strong>.
 - If you are in industry and interested in nominating a new project contact us <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UOFNSTTZIWk83M0g5RTlHMEhMNFUyR1EwQS4u)</strong>.
-
-## Feedback
 ## Contact us
+Use the same two forms from the section above to contact us by specifying the type of inquiry. 
+## Feedback
+If you have ideas or feedback to improve the MathWorks Excellence in Innovation program, please provide comments [here](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions/2).
+We very much value your feedback and any suggestion is much appreciated!
