@@ -125,7 +125,7 @@ Here you can find the list of the projects that have received at least one submi
 ## Video Tutorials
 
 We have recently created a playlist, in our YouTube channel, of video tutorials for some of the submitted solutions to help get a better understanding on how the solutions work and how to run them. A huge thanks to all the students who volunteered for making such useful videos. 
-If you have submitted your solution or still working on it and are interested in submitting a video tutorial of your project, please let us know. We will give you more gadgets as a sign of gratitude. Moreover, the videos will be advertised on several channels including social networks, thus, your work will  get visibility important to lunch for future career! 
+If you have submitted your solution or still working on it and are interested in submitting a video tutorial of your project, please let us know. We will give you more gadgets as a sign of gratitude. Moreover, the videos will be advertised on several marketing channels including social networks, thus, your work will get high visibility important to lunch your future career! 
 
 [**YouTube playlist**](https://www.youtube.com/playlist?list=PLn8PRpmsu08ogRonqegcx8xJCSSQO5yVX)
 
