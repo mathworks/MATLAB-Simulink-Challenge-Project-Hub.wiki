@@ -120,6 +120,13 @@ Here you can find the list of the projects that have received at least one submi
 </td>
 </tbody>
 
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Coastline%20Prediction%20using%20Existing%20Climate%20Change%20Models">Coastline Prediction using Existing Climate Change Models</a>
+</td>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Coastline%20Prediction%20using%20Existing%20Climate%20Change%20Models/student%20submissions">Current submissions<a/>
+</td>
+</tbody>
+
 </table>
 
 ## Video Tutorials
