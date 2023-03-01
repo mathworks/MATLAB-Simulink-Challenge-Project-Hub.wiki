@@ -28,6 +28,7 @@ Below is the list of rewards we currently provide for accepted solutions:
 -	Endorsement for positions at MathWorks (internship, full time, student ambassador)
 -	LinkedIn recommendation 
 -	MathWorks T-shirts 
+-	Selected contributions will receive a $200 Amazon gift card payment 
 ## Discussion Board
 To provide help as you work on the project, we have created the [discussion forum](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions) to allow you to ask any questions and/or share any ideas or doubts. MathWorks engineers will do their best to respond promptly. You can also use the discussion board to seek for collaborators. Each project has a dedicated discussion forum that can be accessed from the project description page directly.
 Please do not hesitate to use the forum to ask any questions!
