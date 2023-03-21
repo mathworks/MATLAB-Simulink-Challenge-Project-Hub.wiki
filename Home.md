@@ -135,7 +135,7 @@ We have recently curated a playlist on our YouTube channel featuring video tutor
 
 If you have submitted your solution or are currently working on one and would like to contribute a video tutorial for your project, please inform us. As a token of our appreciation, we will offer you additional gadgets. Furthermore, these videos will be promoted on various marketing channels, including social networks, providing high visibility for your work, which can be beneficial in launching your future career!
 
-[**YouTube playlist**](https://www.youtube.com/playlist?list=PLn8PRpmsu08ogRonqegcx8xJCSSQO5yVX)
+<a href="https://www.youtube.com/playlist?list=PLn8PRpmsu08ogRonqegcx8xJCSSQO5yVX"><img src="https://user-images.githubusercontent.com/2199339/226729219-5a2bf9b8-4cf8-4c7f-8285-ce9505c4b7c3.png" alt="YouTube playlist" title="YouTube playlist" width="100" height="67"></a>
 
 More videos to come soon!
 
