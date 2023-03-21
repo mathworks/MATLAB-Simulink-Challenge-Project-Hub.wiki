@@ -28,8 +28,7 @@ Below is the list of rewards we currently provide for accepted solutions:
 -	MathWorks T-shirts 
 -	Selected contributions will receive a $200 Amazon gift card payment 
 ## Discussion Board
-To provide help as you work on the project, we have created the [discussion forum](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions) to allow you to ask any questions and/or share any ideas or doubts. MathWorks engineers will do their best to respond promptly. You can also use the discussion board to seek for collaborators. Each project has a dedicated discussion forum that can be accessed from the project description page directly.
-Please do not hesitate to use the forum to ask any questions!
+We have established a discussion forum to assist you in your project, where you can ask questions, share ideas, or clarify any doubts. Our team of MathWorks engineers will make every effort to respond quickly. Additionally, the discussion board is a great place to search for potential collaborators. Each project has its own designated discussion forum, which can be accessed directly from the project description page. Please feel free to utilize the forum and do not hesitate to inquire about anything!
 
 ## Current project submissions
 
@@ -132,8 +131,9 @@ Here you can find the list of the projects that have received at least one submi
 
 ## Video Tutorials
 
-We have recently created a playlist, in our YouTube channel, of video tutorials for some of the submitted solutions to help get a better understanding on how the solutions work and how to run them. A huge thanks to all the students who volunteered for making such useful videos. 
-If you have submitted your solution or still working on it and are interested in submitting a video tutorial of your project, please let us know. We will give you more gadgets as a sign of gratitude. Moreover, the videos will be advertised on several marketing channels including social networks, thus, your work will get high visibility important to launch your future career! 
+We have recently curated a playlist on our YouTube channel featuring video tutorials for some of the submitted solutions, providing a better understanding of their functionality and how to operate them. We extend our immense gratitude to all the students who volunteered their time and effort to create these helpful videos.
+
+If you have submitted your solution or are currently working on one and would like to contribute a video tutorial for your project, please inform us. As a token of our appreciation, we will offer you additional gadgets. Furthermore, these videos will be promoted on various marketing channels, including social networks, providing high visibility for your work, which can be beneficial in launching your future career!
 
 [**YouTube playlist**](https://www.youtube.com/playlist?list=PLn8PRpmsu08ogRonqegcx8xJCSSQO5yVX)
 
