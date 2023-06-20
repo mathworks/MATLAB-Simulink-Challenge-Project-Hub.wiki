@@ -8,18 +8,19 @@ Motivation for educators and students might be:
 
 While the primary aim of the program is to assist educators and students by offering a collection of projects that can be utilized as capstone projects for senior design classes or as master or PhD theses, individuals, including professionals in the industry, are welcome to engage in these projects if they desire.
 ## How to participate
-Choose a project that you wish to undertake and complete the [form](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u) using the project number located at both the top and bottom of the project description page. If you plan on selecting multiple projects, please complete a separate form for each project. Once submitted, a confirmation email will be sent to you, containing more details and a summary of the information you provided in the form. Although a deadline will be given (four months from the sign-up date), it is not mandatory, and you may request more time if needed. We utilize the deadline to determine if the project is still of interest to you after the four-month period, in the event we have not received prior communication from you. If you are working in a team, only one person should sign up as the point of contact for the project. The remaining team members' names will be provided by the point of contact in the submission form, ensuring that everyone receives the rewards.
+Choose a project that you wish to undertake and complete the form available in the project description page. To choose multiple projects, you must visit each project description page and fill out the respective sign-up form. Once submitted, a confirmation email will be sent to you, containing more details and a summary of the information you provided in the form. Although a deadline will be given (four months from the sign-up date), it is not mandatory, and you may request more time if needed. We utilize the deadline to determine if the project is still of interest to you after the four-month period, in the event we have not received prior communication from you. If you are working in a team, only one person should sign up as the point of contact for the project. The remaining team members' names will be provided by the point of contact in the submission form, ensuring that everyone receives the rewards.
 
 ## Instructions for project solution submission
-If you have already registered your intent to complete one of the projects (via this [link](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u)), follow the steps below for completing your project and become eligible for the rewards:
+If you have already registered your intent to complete one of the projects, follow the steps below for completing your project and become eligible for the rewards:
 
 1. Create a GitHub repository and select the open source [BSD 2-Clause](https://opensource.org/licenses/BSD-2-Clause) or [MIT](https://opensource.org/licenses/MIT) license to share your solution publicly. 
 You can create your own repository from this [template](https://github.com/robertogl/ProjectSolution), just follow these simple [instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template)
 
 2. Upload your MATLAB and/or Simulink solution into your repository. We suggest to complete these first steps as you start working on your project to ease collaboration with your team mates and for code version control.
-3. Let us know <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UOFVCUTM4UTFYT0wwMDZPTjAzVFVMR1RXRy4u)</strong> that your solution is ready for evaluation by including a link to the repository. Make sure you use the same email address when you first registered.
+3. Let us know that your solution is ready for evaluation by completing the submission form that is available in the project description page. Make sure you use the same email address when you first registered.
 
-If you submit your solution following these steps, we will review it and if the project requirements are satisfied you will receive the rewards as outlined below and when you [registered](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UMTBZRkc4UTRETjFERVRDWllQRE40OUFSQS4u).
+If you submit your solution following these steps, we will review it and if the project requirements are satisfied you will receive the rewards as outlined below and when you registered.
+
 ## Rewards
 Below is the list of rewards we currently provide for accepted solutions:
 -	Official MathWorks certificate of completion 
@@ -141,10 +142,9 @@ More videos to come soon!
 
 ## Propose your own project ideas
 If you have ideas for new projects with industry relevance and interested in posting them on this repository, please let us know using the forms below. 
- - If you are faculty, let us know about your interest in nominating a new project <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UNU8xUzJQUU0xQ0FBQkNFSjkwTE5aQ0o1Ry4u)</strong>.
-- If you are in industry and interested in nominating a new project contact us <strong>[here](https://forms.office.com/Pages/ResponsePage.aspx?id=ETrdmUhDaESb3eUHKx3B5lOTzSa_A6lPqq2LJKzvpM5UOFNSTTZIWk83M0g5RTlHMEhMNFUyR1EwQS4u)</strong>.
+ - If you are faculty or industry, let us know about your interest in nominating a new project <strong>[here](https://www.mathworks.com/academia/student-challenge/mathworks-excellence-in-innovation-contact-us.html</strong>.
 ## Contact us
-Use the same two forms from the section above to contact us by specifying the type of inquiry. 
+Use the same form from the section above to contact us by specifying the type of inquiry. 
 ## Feedback
 If you have ideas or feedback to improve the MathWorks Excellence in Innovation program, please provide comments [here](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions/2).
 We very much value your feedback and any suggestion is much appreciated!
