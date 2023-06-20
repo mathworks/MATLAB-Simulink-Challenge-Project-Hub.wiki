@@ -142,7 +142,7 @@ More videos to come soon!
 
 ## Propose your own project ideas
 If you have ideas for new projects with industry relevance and interested in posting them on this repository, please let us know using the forms below. 
- - If you are faculty or industry, let us know about your interest in nominating a new project <strong>[here](https://www.mathworks.com/academia/student-challenge/mathworks-excellence-in-innovation-contact-us.html</strong>).
+ - If you are faculty or industry, let us know about your interest in nominating a new project <strong>[here](https://www.mathworks.com/academia/student-challenge/mathworks-excellence-in-innovation-contact-us.html)</strong>.
 ## Contact us
 Use the same form from the section above to contact us by specifying the type of inquiry. 
 ## Feedback
