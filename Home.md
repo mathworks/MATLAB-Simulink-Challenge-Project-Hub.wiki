@@ -1,6 +1,6 @@
-# Welcome to the MathWorks-Excellence-in-Innovation wiki!
+# Welcome to the MATLAB and Simulink Challenge Project Hub wiki!
 
-The MathWorks Excellence in Innovation program provides a list of challenging projects with industry relevance centered around technology trends.
+The MATLAB and Simulink Challenge Project Hub provides a list of challenging projects with industry relevance centered around technology trends.
 Motivation for educators and students might be:
 -	Compelling projects based on industry needs
 -	Gaining skills and experience on industry relevant problems
@@ -146,5 +146,5 @@ If you have ideas for new projects with industry relevance and interested in pos
 ## Contact us
 Use the same form from the section above to contact us by specifying the type of inquiry. 
 ## Feedback
-If you have ideas or feedback to improve the MathWorks Excellence in Innovation program, please provide comments [here](https://github.com/mathworks/MathWorks-Excellence-in-Innovation/discussions/2).
+If you have ideas or feedback to improve the MATLAB and Simulink Challenge Project Hub, please provide comments [here](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/discussions/2).
 We very much value your feedback and any suggestion is much appreciated!
