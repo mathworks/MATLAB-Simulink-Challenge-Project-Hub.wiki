@@ -25,10 +25,15 @@ If you submit your solution following these steps, we will review it and if the 
 Below is the list of rewards we currently provide for accepted solutions:
 
 :scroll:	Official MathWorks certificate of completion 
+
 :briefcase:	Endorsement for positions at MathWorks (internship, full time, student ambassador)
+
 :+1:	LinkedIn recommendation 
+
 :shirt:	MathWorks T-shirts 
+
 :moneybag:	Selected contributions will receive a $200 Amazon gift card payment 
+
 ## Discussion Board
 We have established a discussion forum to assist you in your project, where you can ask questions, share ideas, or clarify any doubts. Our team of MathWorks engineers will make every effort to respond quickly. Additionally, the discussion board is a great place to search for potential collaborators. Each project has its own designated discussion forum, which can be accessed directly from the project description page. Please feel free to utilize the forum and do not hesitate to inquire about anything!
 
