@@ -23,7 +23,7 @@ If you submit your solution following these steps, we will review it and if the 
 
 ## Rewards
 Below is the list of rewards we currently provide for accepted solutions:
--	Official MathWorks certificate of completion 
+:scroll:	Official MathWorks certificate of completion 
 -	Endorsement for positions at MathWorks (internship, full time, student ambassador)
 -	LinkedIn recommendation 
 -	MathWorks T-shirts 
