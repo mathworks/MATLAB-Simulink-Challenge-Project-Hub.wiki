@@ -17,7 +17,8 @@ If you have already registered your intent to complete one of the projects, foll
 You can create your own repository from this [template](https://github.com/robertogl/ProjectSolution), just follow these simple [instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template)
 
 2. Upload your MATLAB and/or Simulink solution into your repository. We suggest to complete these first steps as you start working on your project to ease collaboration with your team mates and for code version control.
-3. Let us know that your solution is ready for evaluation by completing the submission form that is available in the project description page. Make sure you use the same email address when you first registered.
+
+3. Let us know that your solution is ready for evaluation by completing the submission form located on the project description page you selected. Make sure you use the same email address when you first registered.
 
 If you submit your solution following these steps, we will review it and if the project requirements are satisfied you will receive the rewards as outlined below and when you registered.
 
