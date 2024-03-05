@@ -166,7 +166,7 @@ Here you can find the list of the projects that have received at least one submi
 <tbody>
 <td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Intelligent%20Fan%20Air%20Cooling%20System">Intelligent Fan Air Cooling System</a>
 </td>
-<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Intelligent%20Fan%20Air%20Cooling%20System">Current submissions<a/>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/Intelligent%20Fan%20Air%20Cooling%20System/student%20submissions/submissions.md">Current submissions<a/>
 </td>
 </tbody>
 
