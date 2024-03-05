@@ -40,7 +40,7 @@ We have established a discussion forum to assist you in your project, where you 
 
 ## Current project submissions
 
-Here you can find the list of the projects that have received at least one submission and corresponsing link.
+Here you can find the list of the projects that have received at least one submission and corresponding link.
 
 <table>
 <tbody>
