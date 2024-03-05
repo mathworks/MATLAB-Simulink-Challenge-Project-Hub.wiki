@@ -184,6 +184,13 @@ Here you can find the list of the projects that have received at least one submi
 </td>
 </tbody>
 
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Snake-like%20Robot%20Modeling%20and%20Navigation">Snake-like Robot Modeling and Navigation</a>
+</td>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/Snake-like%20Robot%20Modeling%20and%20Navigation/student%20submissions/submissions.md">Current submissions<a/>
+</td>
+</tbody>
+
 </table>
 
 ## Video Tutorials
