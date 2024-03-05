@@ -135,6 +135,55 @@ Here you can find the list of the projects that have received at least one submi
 </td>
 </tbody>
 
+<tbody>
+<td><a href="https://github.com/mathworks/MathWorks-Excellence-in-Innovation/tree/main/projects/Control%2C%20Modeling%2C%20Design%2C%20and%20Simulation%20of%20Modern%20HVAC%20Systems">Control, Modeling, Design, and Simulation of Modern HVAC Systems</a>
+</td>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/Control%2C%20Modeling%2C%20Design%2C%20and%20Simulation%20of%20Modern%20HVAC%20Systems/student%20submissions/submissions.md">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Landslide%20Susceptibility%20Mapping%20using%20Machine%20Learning">Landslide Susceptibility Mapping using Machine Learning</a>
+</td>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/Landslide%20Susceptibility%20Mapping%20using%20Machine%20Learning/student%20submissions/submissions.md">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Techno-Economic%20Assessment%20of%20Green%20Hydrogen%20Production">Techno-Economic Assessment of Green Hydrogen Production</a>
+</td>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/Techno-Economic%20Assessment%20of%20Green%20Hydrogen%20Production/student%20submissions/submissions.md">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Wind%20Turbine%20Predictive%20Maintenance%20Using%20Machine%20Learning">Wind Turbine Predictive Maintenance Using Machine Learning</a>
+</td>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/Wind%20Turbine%20Predictive%20Maintenance%20Using%20Machine%20Learning/student%20submissions/submissions.md">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Intelligent%20Fan%20Air%20Cooling%20System">Intelligent Fan Air Cooling System</a>
+</td>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Intelligent%20Fan%20Air%20Cooling%20System">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Green%20Hydrogen%20Production">Green Hydrogen Production</a>
+</td>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/Green%20Hydrogen%20Production/student%20submissions/submissions.md">Current submissions<a/>
+</td>
+</tbody>
+
+<tbody>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/tree/main/projects/Carbon%20Neutrality">Carbon Neutrality</a>
+</td>
+<td><a href="https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/Carbon%20Neutrality/student%20submissions/submissions.md">Current submissions<a/>
+</td>
+</tbody>
+
 </table>
 
 ## Video Tutorials
