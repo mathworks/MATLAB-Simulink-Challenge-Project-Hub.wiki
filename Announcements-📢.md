@@ -1,6 +1,6 @@
 <table>
         <tr valign="top" width="33%">
-            <h3>Sustainability and Renewable Energy Challenge 2024* 🌞</h3>
+            <h3>Sustainability and Renewable Energy Challenge 2024 🌞</h3>
             <i>After the success of our first edition, we announce the launch of the second MathWorks Sustainability and Renewable Energy Challenge! Submit <strong>innovative solutions</strong> to sustainability and renewable energy challenges. You can expand on previous submissions to create more impactful solutions. Ensure your work is sufficiently novel and highlight your contributions in the documentation. Participate for a chance to <strong> win up to $1000. </strong> Visit this <a href="https://www.mathworks.com/academia/student-challenge/sustainability-and-renewable-energy-challenge-2024.html">page</a> for more details.</i>
         </tr>
         <tr valign="top" width="33%">
