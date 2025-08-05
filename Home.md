@@ -10,6 +10,9 @@ While the primary aim of the program is to assist educators and students by offe
 ## How to participate
 Choose a project that you wish to undertake and complete the form available in the project description page. To choose multiple projects, you must visit each project description page and fill out the respective sign-up form. Once submitted, a confirmation email will be sent to you, containing more details and a summary of the information you provided in the form. Although a deadline will be given (four months from the sign-up date), it is not mandatory, and you may request more time if needed. We utilize the deadline to determine if the project is still of interest to you after the four-month period, in the event we have not received prior communication from you. If you are working in a team, only one person should sign up as the point of contact for the project. The remaining team members' names will be provided by the point of contact in the submission form, ensuring that everyone receives the rewards.
 
+📌 Please read our **[Generative AI Guidelines](GENERATIVE_AI_GUIDELINES.md)** before starting your project. Submissions with unverified, misunderstood, or misused AI-generated work will **not** be accepted.
+
+
 ## Instructions for project solution submission
 If you have already registered your intent to complete one of the projects, follow the steps below for completing your project and become eligible for the rewards:
 
