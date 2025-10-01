@@ -16,12 +16,17 @@ Choose a project that you wish to undertake and complete the form available in t
 ## Instructions for project solution submission
 If you have already registered your intent to complete one of the projects, follow the steps below for completing your project and become eligible for the rewards:
 
-1. Create a GitHub repository and select the open source [BSD 2-Clause](https://opensource.org/licenses/BSD-2-Clause) or [MIT](https://opensource.org/licenses/MIT) license to share your solution publicly. 
-You can create your own repository from this [template](https://github.com/robertogl/ProjectSolution), just follow these simple [instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template)
+1.1. **Create a public GitHub repository**
+   Choose an open-source license: **[BSD 2-Clause](https://opensource.org/licenses/BSD-2-Clause)** or **[MIT](https://opensource.org/licenses/[MIT](https://opensource.org/licenses/MIT))**.
+   You may create your repository from our [template](https://github.com/robertogl/ProjectSolution)—follow these [instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template).
 
-2. Upload your MATLAB and/or Simulink solution into your repository. We suggest to complete these first steps as you start working on your project to ease collaboration with your team mates and for code version control.
+2. **Upload your MATLAB and/or Simulink solution**
+   Do this early to enable collaboration with teammates and to use version control.
+   Follow the **[Repository Guidelines](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/wiki/Submission-Instructions-&-Project-Repository-Guidelines#b-repository-guidelines)** so your solution is **easy to run, test, and verify with minimal setup**.
 
-3. Let us know that your solution is ready for evaluation by completing the submission form located on the project description page you selected. Make sure you use the same email address when you first registered.
+3. **Notify us for evaluation**
+   When ready, complete the **submission form** on your project’s description page.
+   Use the **same email address** you used when you first registered.
 
 If you submit your solution following these steps, we will review it and if the project requirements are satisfied you will receive the rewards as outlined below and when you registered.
 
