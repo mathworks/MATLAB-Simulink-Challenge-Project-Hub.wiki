@@ -16,13 +16,13 @@ Choose a project that you wish to undertake and complete the form available in t
 ## Instructions for project solution submission
 If you have already registered your intent to complete one of the projects, follow the steps below for completing your project and become eligible for the rewards:
 
-1.1. **Create a public GitHub repository**
+1. **Create a public GitHub repository**
    Choose an open-source license: **[BSD 2-Clause](https://opensource.org/licenses/BSD-2-Clause)** or **[MIT](https://opensource.org/licenses/[MIT](https://opensource.org/licenses/MIT))**.
    You may create your repository from our [template](https://github.com/robertogl/ProjectSolution)—follow these [instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template).
 
 2. **Upload your MATLAB and/or Simulink solution**
    Do this early to enable collaboration with teammates and to use version control.
-   Follow the **[Repository Guidelines](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/wiki/Submission-Instructions-&-Project-Repository-Guidelines#b-repository-guidelines)** so your solution is **easy to run, test, and verify with minimal setup**.
+   Follow the **[Repository Guidelines](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/wiki/Submission-Instructions-&-Project-Repository-Guidelines#b-repository-guidelines)** so your solution is **easy to run, test, and verify with minimal setup** and can be evaluated smoothly and fairly.
 
 3. **Notify us for evaluation**
    When ready, complete the **submission form** on your project’s description page.
