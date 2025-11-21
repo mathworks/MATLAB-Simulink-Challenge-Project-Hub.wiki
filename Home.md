@@ -48,7 +48,7 @@ We have established a discussion forum to assist you in your project, where you 
 
 ## Current project submissions
 
-You can find the list of all the accepted submissions grouped by megatrends and projects [here](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/ALL_SUBMISSIONS.md).
+You can find the list of all the accepted submissions grouped by megatrends and projects [here](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/blob/main/projects/ALL_SUBMISSIONS.md).
 
 ## Video Tutorials
 
