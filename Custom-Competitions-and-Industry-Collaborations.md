@@ -1,5 +1,5 @@
 # Create and Support Real-World Student Challenges
-<h3>Host Your Own Custom Challenge based on our project descriptions! 🎓</h3>
+<h3>Host Your Own Custom competition based on our project descriptions! 🎓</h3>
 We invite educators to host custom challenges for a school, class, or conference using our curated project descriptions. Choose from a range of projects or emerging trends and tailor the challenge to your educational or event goals. These challenges promote hands-on, real-world application of knowledge, with optional monetary prizes and recognition for outstanding solutions. Contact us <a href="https://www.mathworks.com/academia/student-challenge/mathworks-excellence-in-innovation-contact-us.html">here</a> to organize your challenge and create an engaging, rewarding experience for your students or participants.
 
 <h3>Industry Collaboration 🏭🤝</h3>
